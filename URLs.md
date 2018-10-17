@@ -1,1 +1,1 @@
-[http://lucascranach.org/](Hauptseite)
+[Hauptseite](http://lucascranach.org/)
