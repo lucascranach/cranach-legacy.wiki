@@ -1,2 +1,2 @@
-[Hauptseite](http://lucascranach.org/)
-[Testbereich](http://lucascranach.org/dev)
+- [Hauptseite](http://lucascranach.org/)
+- [Testbereich](http://lucascranach.org/dev)
