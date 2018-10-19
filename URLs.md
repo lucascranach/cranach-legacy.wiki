@@ -1,7 +1,5 @@
 ## [Live Seite](http://lucascranach.org/)
 
-## [Entwicklungsumgebung](http://lucascranach.org/dev)
-gheydenreich:maastricht23
+## [Entwicklungsumgebung](http://gheydenreich:Maastricht23@lucascranach.org/dev)
 
-## [Clearingumgebung](http://lucascranach.org/admin)
-gheydenreich:maastricht23
+## [Clearingumgebung](http://gheydenreich:Maastricht23@lucascranach.org/admin)
