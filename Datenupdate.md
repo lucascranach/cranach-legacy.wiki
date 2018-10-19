@@ -9,3 +9,4 @@ Zweimal pro Jahr. In der Regel ca. 100 neue Gemälde. Jörg
 ## Step 7: Daten werden in Testumgebung eingelesen und kontrolliert
 
 ## Next Step: Freischaltung der aktuell geclearten Daten
+Nach Freischaltung Gunnar Bescheid zwecks Review der Live Daten.
