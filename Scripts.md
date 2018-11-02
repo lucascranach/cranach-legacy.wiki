@@ -1,5 +1,12 @@
-# iipimage.sh
+## iipimage.sh
 erzeugt pyramidiale TIFFS
 
-# symLinks.sh
+## moveImages.sh
+kopiert die Bilder ins IIPIMAGES Verzeichnis
+
+## symLinks.sh
 Referenziert die Bilder ins HTML Verzeichnis
+
+
+## Sonderfälle
+RKD Museum 
