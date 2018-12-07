@@ -200,9 +200,37 @@ Abschließend muss die neu auf den Webserver geladene XML-Datei mit einem Rechts
 
 Die ausgewählte Datei wird in „ThesXMLExport.xml“ umbenannt.
 
-## Datenbank cdaSqlImport in cdaSql wandeln
+## Datenbank cdaSqlImport in cdaSqlAdmin wandeln
 
-Der letzte Schritt ist nun die Datenbank „cdaSqlImport“ in „cdaSql“ umzubenennen und somit das Update livezuschalten.
+Der vorletzte Schritt ist nun die Datenbank „cdaSqlImport“ in „cdaSqlAdmin“ umzubenennen und somit dem Cranach Team zur inhaltlichen Kontrolle bereit zu stellen.
+
+Zunächst muss man sich nochmals in die administrative Datenbank-Oberfläche des Cranach-Projekts einloggen http://www.lucascranach.org/phpmyadmin.
+
+Nun wechseln wir im Menü auf der linken Seite in die Tabelle „cdaSqlAdmin“.
+
+Zuerst müssen wir die Admin Datenbank „cdaSqlAdmin“ umkopieren:
+
+> ACHTUNG: Bitte zuerst nochmals Kontrollieren ob man sich wirklich im Datenbankbereich „cdaSqlAdmin“ befindet!
+
+Im Datenbankbereich oben rechts Klicken wir auf Operationen um hier die Datenbank cdaSqlAdmin in cdaSqlAdminTmp umzubenennen.
+
+Nach dem die Umbenennung erfolgreich abgeschlossen wurde, wählen wir auf der linken Seite die Datenbank „cdaSqlImport“ an.
+
+Wir gelangen in den Datenbankbereich hier werden sämtliche Tabellen und Strukturen dargestellt.
+
+> ACHTUNG: Bitte zuerst nochmals Kontrollieren ob man sich wirklich im Datenbankbereich „cdaSqlImport“ befindet!
+
+Im Datenbankbereich oben rechts Klicken wir auf Operationen um hier die cdaSqlImport zu kopieren.
+
+Im Bereich „Datenbank kopieren nach:“ geben wir den Namen „cdaSqlAdmin“ ein, wählen „Struktur und Daten“ und Klicken auf „OK“.
+
+Die Meldung „Datenbank cdaSqlImport wurde nach cdaSqlAdmin kopiert“ bestätigt dass die Tabelle erfolgreich umkopiert wurde.
+
+Der Import kann jetzt vom Team unter der URL [http://lucascranach.org/admin](http://lucascranach.org/admin) überprüft werden.
+
+## Import live schalten
+
+Der letzte Schritt ist nun die Datenbank „cdaSqlAdmin“ in „cdaSql“ umzubenennen und somit das Update livezuschalten.
 
 Zunächst muss man sich nochmals in die administrative Datenbank-Oberfläche des Cranach-Projekts einloggen http://www.lucascranach.org/phpmyadmin.
 
@@ -214,24 +242,18 @@ Zuerst müssen wir die Live Datenbank „cdaSql“ umkopieren:
 
 Im Datenbankbereich oben rechts Klicken wir auf Operationen um hier die Datenbank cdaSql in cdaSqlTmp umzubenennen.
 
-Nach dem die Umbenennung erfolgreich abgeschlossen wurde, wählen wir auf der linken Seite die Datenbank „cdaSqlImport“ an.
+Nach dem die Umbenennung erfolgreich abgeschlossen wurde, wählen wir auf der linken Seite die Datenbank „cdaSqlAdmin“ an.
 
 Wir gelangen in den Datenbankbereich hier werden sämtliche Tabellen und Strukturen dargestellt.
 
-> ACHTUNG: Bitte zuerst nochmals Kontrollieren ob man sich wirklich im Datenbankbereich „cdaSqlImport“ befindet!
+> ACHTUNG: Bitte zuerst nochmals Kontrollieren ob man sich wirklich im Datenbankbereich „cdaSqlAdmin“ befindet!
 
-Im Datenbankbereich oben rechts Klicken wir auf Operationen um hier die cdaSqlImport zu kopieren.
+Im Datenbankbereich oben rechts Klicken wir auf Operationen um hier die cdaSqlAdmin zu kopieren.
 
 Im Bereich „Datenbank kopieren nach:“ geben wir den Namen „cdaSql“ ein, wählen „Struktur und Daten“ und Klicken auf „OK“.
 
-Die Meldung „Datenbank cdaSqlImport wurde nach cdaSql kopiert“ bestätigt dass die Tabelle erfolgreich umkopiert wurde.
+Die Meldung „Datenbank cdaSqlAdmin wurde nach cdaSql kopiert“ bestätigt dass die Tabelle erfolgreich umkopiert wurde.
 
-Abschließend sollte man die temporäre Datenbank „cdaSqlTmp“ löschen.
 
-Hierfür auf der linken Seite die Datenbank „cdaSqlTmp“ auswählen.
-
-> ACHTUNG: Bitte zuerst nochmals Kontrollieren ob man sich wirklich im Datenbankbereich „cdaSqlTmp“ befindet!
-
-Als nächstes Klicken wir oben rechts auf löschen und bestätigen die Sicherheitsabfrage mit ok.
 
 **Der Importvorgang ist nun abgeschlossen.**
