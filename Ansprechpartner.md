@@ -5,5 +5,6 @@ www.lucascranach.org
 jana.herrschaft@kunstpalast.de
 T +49 211-89 90200 | F +49 211-89 29307
 
-|---|---|
-| Jana Herrschaft | |
+name|function
+---|---
+Jana Herrschaft | 
