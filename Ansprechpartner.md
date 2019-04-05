@@ -1,9 +1,13 @@
 ## Leitung
 
-# Prof. Dr. Gunnar Heydenreich 
+### Prof. Dr. Gunnar Heydenreich 
 Institut für Restaurierungs- und Konservierungswissenschaft<br>
 +49 221 8275 3837<br>
 gunnar.heydenreich@th-koeln.de
+
+
+***
+
 
 ## Content
 
@@ -17,3 +21,17 @@ Wissenschaftliche Mitarbeiterin | Cranach Digital Archive (cda) <br>
 +49 211-89 90200<br>
 jana.herrschaft@kunstpalast.de
 
+### Helen Smith
+Mellon Fellow<br>
+Kunstpalast<br>
+cda@kunstpalast.de
+
+***
+
+## Daten
+
+### Tina Köhler
+Landeshauptstadt Düsseldorf Kulturamt<br>
+Digitales Kunst- und Kulturarchiv Düsseldorf<br>
++49-(0)211.89-24203<br>
+tina.koehler@duesseldorf.de
