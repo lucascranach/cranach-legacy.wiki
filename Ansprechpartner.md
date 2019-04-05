@@ -35,3 +35,12 @@ Landeshauptstadt Düsseldorf Kulturamt<br>
 Digitales Kunst- und Kulturarchiv Düsseldorf<br>
 +49-(0)211.89-24203<br>
 tina.koehler@duesseldorf.de
+
+***
+
+## Hosting
+
+### Uwe Solleder
+MSD Computersysteme GmbH<br>
++49 (211) 21099 - 0<br>
+us@msdnet.de
