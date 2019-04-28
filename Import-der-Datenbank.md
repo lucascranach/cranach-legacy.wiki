@@ -256,7 +256,7 @@ Die Meldung „Datenbank cdaSqlAdmin wurde nach cdaSql kopiert“ bestätigt das
 
 ## Aufbau der Overview Tabelle
 
-Für die Dev Version muss noch eine zusätzliche Tabelle in der DB aufgebaut werden. Das notwendige Script befindet sich unter:
+Für die Dev Version muss noch eine zusätzliche Tabelle in der DB aufgebaut werden. Das notwendige SQL Statement befindet sich unter:
 
 `/home/mkpacc/SCRIPTS/sql-scripts/objectIndex.sql`
 
