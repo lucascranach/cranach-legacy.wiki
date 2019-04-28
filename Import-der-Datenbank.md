@@ -254,6 +254,10 @@ Im Bereich „Datenbank kopieren nach:“ geben wir den Namen „cdaSql“ ein, 
 
 Die Meldung „Datenbank cdaSqlAdmin wurde nach cdaSql kopiert“ bestätigt dass die Tabelle erfolgreich umkopiert wurde.
 
+## Aufbau der Overview Tabelle
 
+Für die Dev Version muss noch eine zusätzliche Tabelle in der DB aufgebaut werden. Das notwendige Script befindet sich unter:
+
+`/home/mkpacc/SCRIPTS/sql-scripts/objectIndex.sql`
 
 **Der Importvorgang ist nun abgeschlossen.**
