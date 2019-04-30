@@ -82,7 +82,92 @@ _(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x]
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/sX.png)
 
+### Section 3:
+
+### Section 4:
+
+### Section 5:
+
+### Section 6:
+
+### Section 7:
+
+### Section 8:
+
+### Section 9:
+
+### Section 10:
+
+### Section 11:
+
+### Section 12:
+
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s12.png)
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s12_1.png)
+
+### Section 13:
+
+### Section 14:
+
+### Section 15:
+
+### Section 16:
+
+### Section 17:
+
+### Section 18:
+
+### Section 19:
+
+### Section 20:
+
+### Section 21:
+
+### Section 22:
+
+### Section 23:
+
+### Section 24:
+
+### Section 25:
+
+### Section 26:
+
+### Section 27:
+
+### Section 28:
+
+### Section 29:
+
+### Section 30:
+
+### Section 31:
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s31.png)
+
+### Section 32:
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s32.png)
+
+### Section 33:
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s33.png)
+
+### Section 34:
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s34.png)
+
+### Section 35:
+
+## Condition Report: 
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/condition_report.png)
+
+### Conservation Report
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/conservation_report.png)
+
 
 
 
