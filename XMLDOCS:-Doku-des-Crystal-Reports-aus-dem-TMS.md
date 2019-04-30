@@ -26,3 +26,50 @@ und Englisch (Gruppe 2).
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s1_1.png)
 
+In den jeweiligen Gruppen sind mehrere Details aufgelistet, welche Zuordnungen 
+weiterer Künstler die mit dem Kunstwerk in Verbindung gebracht werden beinhalten.
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s1_2.png)
+
+Details 1, 2, 3 und weitere:
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s1_3.png)
+
+Im ersten Detail Tag befinden sich bis zu 4 weitere Sektionen. Sektion 0, 1, 2 und 5 sind 
+immer vorhanden, weitere sind optional.
+* „SectionNumber=0“: **Anzeige Reihenfolge**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[0].Field.Value)_
+* „SectionNumber=1“: **Funktion**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[1].Field.Value)_
+* „SectionNumber=2“: **Künstler Name**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[2].Field.Value)_
+* „SectionNumber=3“: **Prefix**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[3].Field.Value)_
+* „SectionNumber=4“: **Suffix**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[4].Field.Value)_
+
+***
+
+> Achtung! NUR falls Person Unbekannt ist werden die Felder 5, 6, 7 und 8 eingebunden und 
+überschreiben die vorhergehenden!
+
+* „SectionNumber=5“: **Anzeige Reihenfolge**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[5].Field.Value)_
+* „SectionNumber=6“: **Funktion**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[6].Field.Value)_
+* „SectionNumber=7“: **Prefix**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[7].Field.Value)_
+* „SectionNumber=8“: **Suffix**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[8].Field.Value)_
+
+***
+
+* „SectionNumber=9“: **Nametype**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[9].Field.Value)_
+* „SectionNumber=10“: **Anderer Name**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[10].Field.Value)_
+* „SectionNumber=11“: **Remarks**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[11].Field.Value)_
+* „SectionNumber=12“: **Display Date**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[12].Field.Value)_
+
