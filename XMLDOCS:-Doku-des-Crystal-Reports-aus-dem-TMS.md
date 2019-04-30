@@ -73,3 +73,16 @@ _(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x]
 * „SectionNumber=12“: **Display Date**
 _(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x].Section[12].Field.Value)_
 
+### Section 2:
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s2.png)
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s2_1.png)
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s2_2.png)
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/sX.png)
+
+![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s12.png)
+
+
+
