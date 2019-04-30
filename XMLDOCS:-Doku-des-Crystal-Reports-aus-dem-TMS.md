@@ -275,39 +275,110 @@ Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Subreport8“. 
 
 Die Details sind nochmals in mehrere Sektionen unterteilt:
 
-* „SectionNumber=0“: Beschreibung / Interpretation / Kommentare
-(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[0].Text.TextValue)
-* „SectionNumber=1“: Texteintrag
-(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[1].Field.Value)
-* „SectionNumber=2“: Unbekannt (!)
-(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[2].Text.TextValue)
-* „SectionNumber=3“: Autor / Datum
-(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[3].Field.Value)
-* „SectionNumber=4“: Unbekannt (!)
-(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[4].Field.Value)
+* „SectionNumber=0“: **Beschreibung / Interpretation / Kommentare**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[0].Text.TextValue)_
+* „SectionNumber=1“: **Texteintrag**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[1].Field.Value)_
+* „SectionNumber=2“: **Unbekannt (!)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[2].Text.TextValue)_
+* „SectionNumber=3“: **Autor / Datum**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[3].Field.Value)_
+* „SectionNumber=4“: **Unbekannt (!)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[4].Field.Value)_
 
 ### Section 32:
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s32.png)
 
+Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Subreport10“. Im 
+Subreport "Verzeichnis befinden sich Bäume mit dem Tag „Details“. 
+
+In Details ist in einer Sektion aufgeführt:
+
+* „SectionNumber=0“: **Literatur**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[32].Subreport.Details[0].Section[1].Text.TextValue)_
+
 ### Section 33:
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s33.png)
+
+Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Subreport2“. Im 
+Subreport-Verzeichnis befindet sich ein Baum mit dem Tag „Details“. 
+Dieser wieder rum ist unterteilt in zwei Sektionen.
+
+* „SectionNumber=0“: **Standort Beschreibung (unnötig!)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[33].Subreport.Details[0].Section[0].Text.TextValue)_
+* „SectionNumber=1“: **Schlagwort oder Standort Cranach Objekt (!)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[33].Subreport.Details[0].Section[1].Field.Value)_
+
+> Diese Sektion muss nochmals besprochen werden!
 
 ### Section 34:
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s34.png)
 
+Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Unterbericht1“. Im 
+Subreport"Verzeichnis befinden sich weitere Bäume mit dem Tag „Details“. Diese wieder 
+rum sind unterteilt in 3 Sektionen.
+
+* „SectionNumber=0“: **Anzeige Reihenfolge**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[34].Subreport.Details[0].Section[0].Text.TextValue)_
+* „SectionNumber=1“: **Rolle (Besitzer/ Repository, Eigentümer / Owner)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[34].Subreport.Details[0].Section[1].Field.Value)_
+* „SectionNumber=2“: **Name**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[34].Subreport.Details[0].Section[2].Text.TextValue)_
+
 ### Section 35:
+
+KlimaY, AusstellungsY und Transporthinweise: special handling, packing and 
+display requirements 
+
+> Muss noch abgeklärt werden!
+
+***
+
+**ACHTUNG! FOLGENDER CONDITION- UND CONSERVATION-REPORT FINDET JETZT IN EINER ABGEKAPSELTEN XML-DATEI STATT!**
 
 ## Condition Report: 
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/condition_report.png)
 
+Die Struktur ist umschlossen von einer Sektion, eines Subreports und eines weiteren 
+Details"Tag. In dem inneren Details"Baum liegen die zu verwendenden Werte in 
+weiteren Untersektionen.
+
+* „SectionNumber=0“: **Typus (z.B. Condition Report / Zustandsprotokoll [!]**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[0].Section[0].Field.Value)_
+* „SectionNumber=2“: **Report**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[0].Section[1].Field.Value)_
+* „SectionNumber=5“: **Bearbeitung**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[0].Section[2].Field.Value)_
+* „SectionNumber=6“: **Autor**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[0].Section[3].Text.TextValue)_
+* „SectionNumber=7“: **leer [!]**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[0].Section[4].Field.Value)_
+* „SectionNumber=8“: **Korrekturleser [?]**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[0].Section[5].Field.Value)_
+
 ### Conservation Report
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/conservation_report.png)
 
+Auch hier ist die Struktur umschlossen von einer Sektion, **eines** Subreports und eines
+oder **mehrerer** Details. In den inneren Details"Bäumen liegen die zu verwendenden 
+Werte in weiteren Untersektionen.
 
+* „SectionNumber=0“: **Typus (z.B. Conservation Report /Restaurierungsdokumentation [!])**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[x].Section[0].Field.Value)_
+* „SectionNumber=3“: **Maßnahmen**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[x].Section[1].Field.Value)_
+* „SectionNumber=5“: **Bearbeitung**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[x].Section[2].Field.Value)_
+* „SectionNumber=6“: **Autor**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[x].Section[3].Text.TextValue)_
+* „SectionNumber=7“: **leer [!]**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[x].Section[4].Field.Value)_
+* „SectionNumber=8“: **Korrekturleser [?]**
+_(Pfad:rootElement.Group[0].Details[x].Section.Subreport.Details[x].Section[5].Field.Value)_
 
 
