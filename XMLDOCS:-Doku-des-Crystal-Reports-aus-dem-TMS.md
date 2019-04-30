@@ -177,43 +177,114 @@ _(Pfad:rootElement.Group[0].GroupHeader.Section[12].Subreport.Details[x].Section
 
 ### Section 13: _(Default Aufbau)_
 
+* „Inhalt “: **Beschreibung**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[13].Field.Value)_
+
 ### Section 14: _(Default Aufbau)_
+
+* „Inhalt “: **Beschreibung (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[14].Field.Value)_
 
 ### Section 15: _(Default Aufbau)_
 
+* „Inhalt “: **Provenienz**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[15].Field.Value)_
+
 ### Section 16: _(Default Aufbau)_
+
+* „Inhalt “: **Provenienz (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[16].Field.Value)_
 
 ### Section 17: _(Default Aufbau)_
 
+* „Inhalt “: **Material/Technik**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[17].Field.Value)_
+
 ### Section 18: _(Default Aufbau)_
+
+* „Inhalt “: **Material/Technik (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[18].Field.Value)_
 
 ### Section 19: _(Default Aufbau)_
 
+* „Inhalt “: **Datierung / Künstlersignatur / Unterzeichner**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[19].Field.Value)_
+
 ### Section 20: _(Default Aufbau)_
+
+* „Inhalt “: **Datierung / Künstlersignatur / Unterzeichner (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[20].Field.Value)_
 
 ### Section 21: _(Default Aufbau)_
 
+* „Inhalt “: **Beschriftung**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[21].Field.Value)_
+
 ### Section 22: _(Default Aufbau)_
+
+* „Inhalt “: **Beschriftung (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[22].Field.Value)_
 
 ### Section 23: _(Default Aufbau)_
 
+* „Inhalt “: **Stempel / Zeichen**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[23].Field.Value)_
+
 ### Section 24: _(Default Aufbau)_
+
+* „Inhalt “: **Stempel / Zeichen (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[24].Field.Value)_
 
 ### Section 25: _(Default Aufbau)_
 
+* „Inhalt “: **Verwandte Arbeiten**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[25].Field.Value)_
+
 ### Section 26: _(Default Aufbau)_
+
+* „Inhalt “: **Verwandte Arbeiten (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[26].Field.Value)_
 
 ### Section 27: _(Default Aufbau)_
 
+* „Inhalt “: **Ausstellungsgeschichte**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[27].Field.Value)_
+
 ### Section 28: _(Default Aufbau)_
+
+* „Inhalt “: **Ausstellungsgeschichte (engl.)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[28].Field.Value)_
 
 ### Section 29: _(Default Aufbau)_
 
+* „Inhalt “: **Literatur / Quellen**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[29].Field.Value)_
+
 ### Section 30: _(Default Aufbau)_
+
+* „Inhalt “: **Linked! Verbindung mit anderen Objekten**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[30].Field.Value)_
+
+> Derzeitig noch nicht richtig Dargestellt! 
 
 ### Section 31: _(Default Aufbau)_
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s31.png)
+
+Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Subreport8“. Im Subreport "Verzeichnis befinden sich Bäume mit dem Tag „Details“. Diese unterteilen den Inhalt in Deutsch und Englisch.  
+
+Die Details sind nochmals in mehrere Sektionen unterteilt:
+
+* „SectionNumber=0“: Beschreibung / Interpretation / Kommentare
+(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[0].Text.TextValue)
+* „SectionNumber=1“: Texteintrag
+(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[1].Field.Value)
+* „SectionNumber=2“: Unbekannt (!)
+(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[2].Text.TextValue)
+* „SectionNumber=3“: Autor / Datum
+(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[3].Field.Value)
+* „SectionNumber=4“: Unbekannt (!)
+(Pfad:rootElement.Group[0].GroupHeader.Section[31].Subreport.Details[0].Section[4].Field.Value)
 
 ### Section 32:
 
