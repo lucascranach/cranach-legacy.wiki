@@ -76,29 +76,48 @@ _(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x]
 ### Section 2:
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s2.png)
 
+Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Subreport6“
+
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s2_1.png)
+
+Im Subreport"Verzeichnis befinden sich Unterbäume mit dem Tag „Details Level=1“ 
+welche entweder eine oder zwei weitere Untersektionen beinhalten.
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s2_2.png)
 
+* „SectionNumber=0“: **Anzeige Reihenfolge**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[2].Subreport.Details[x].Section[0].Field.Value)_
+* „SectionNumber=1“: **Titeltyp**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[2].Subreport.Details[x].Section[1].Field.Value)_
+* „SectionNumber=2“: **Sprache**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[2].Subreport.Details[x].Section[2].Field.Value)_
+* „SectionNumber=3“: **Titel**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[2].Subreport.Details[x].Section[3].Field.Value)_
+* „SectionNumber=4“: **Remarks**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[2].Subreport.Details[x].Section[4].Field.Value)_
+
+#### **Allgemeines Bild eines Default1Aufbaus der obersten Sektionsebene:**
+
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/sX.png)
 
-### Section 3:
+### Section 3: _(Default Aufbau)_
 
-### Section 4:
 
-### Section 5:
+### Section 4: _(Default Aufbau)_
 
-### Section 6:
+### Section 5: _(Default Aufbau)_
 
-### Section 7:
+### Section 6: _(Default Aufbau)_
 
-### Section 8:
+### Section 7: _(Default Aufbau)_
 
-### Section 9:
+### Section 8: _(Default Aufbau)_
 
-### Section 10:
+### Section 9: _(Default Aufbau)_
 
-### Section 11:
+### Section 10: _(Default Aufbau)_
+
+### Section 11: _(Default Aufbau)_
 
 ### Section 12:
 
@@ -106,43 +125,43 @@ _(Pfad:rootElement.Group[0].GroupHeader.Section[1].Subreport.Group[0].Details[x]
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s12_1.png)
 
-### Section 13:
+### Section 13: _(Default Aufbau)_
 
-### Section 14:
+### Section 14: _(Default Aufbau)_
 
-### Section 15:
+### Section 15: _(Default Aufbau)_
 
-### Section 16:
+### Section 16: _(Default Aufbau)_
 
-### Section 17:
+### Section 17: _(Default Aufbau)_
 
-### Section 18:
+### Section 18: _(Default Aufbau)_
 
-### Section 19:
+### Section 19: _(Default Aufbau)_
 
-### Section 20:
+### Section 20: _(Default Aufbau)_
 
-### Section 21:
+### Section 21: _(Default Aufbau)_
 
-### Section 22:
+### Section 22: _(Default Aufbau)_
 
-### Section 23:
+### Section 23: _(Default Aufbau)_
 
-### Section 24:
+### Section 24: _(Default Aufbau)_
 
-### Section 25:
+### Section 25: _(Default Aufbau)_
 
-### Section 26:
+### Section 26: _(Default Aufbau)_
 
-### Section 27:
+### Section 27: _(Default Aufbau)_
 
-### Section 28:
+### Section 28: _(Default Aufbau)_
 
-### Section 29:
+### Section 29: _(Default Aufbau)_
 
-### Section 30:
+### Section 30: _(Default Aufbau)_
 
-### Section 31:
+### Section 31: _(Default Aufbau)_
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s31.png)
 
