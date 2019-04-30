@@ -102,28 +102,78 @@ _(Pfad:rootElement.Group[0].GroupHeader.Section[2].Subreport.Details[x].Section[
 
 ### Section 3: _(Default Aufbau)_
 
+* „Inhalt “: **Klassifizierung**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[3].Field.Value)_
 
 ### Section 4: _(Default Aufbau)_
 
+* „Inhalt “: **Objektbezeichnung**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[4].Field.Value)_
+
 ### Section 5: _(Default Aufbau)_
+
+* „Inhalt “: **Inventarnummer (Object Number)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[5].Field.Value)_
 
 ### Section 6: _(Default Aufbau)_
 
+* „Inhalt “: **ObjectID (not used!)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[6].Field.Value)_
+
 ### Section 7: _(Default Aufbau)_
+
+* „Inhalt “: **Maße**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[7].Field.Value)_
+
+> Achtung! Deutsch Englisch mit # im Feld getrennt!!
 
 ### Section 8: _(Default Aufbau)_
 
+* „Inhalt “: **Datierung**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[8].Field.Value)_
+
+> Achtung! Deutsch Englisch mit # im Feld getrennt!!
+
 ### Section 9: _(Default Aufbau)_
+
+* „Inhalt “: **Anfangsdatum**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[9].Field.FormattedValue )_
+
+> Achtung! FormattedValue Tag verwenden wegen Nachkommastellen!
 
 ### Section 10: _(Default Aufbau)_
 
+* „Inhalt “: **Enddatum**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[10].Field.FormattedValue)_
+
+> Achtung! FormattedValue Tag verwenden wegen Nachkommastellen!
+
 ### Section 11: _(Default Aufbau)_
 
+* „Inhalt “: **Datierung (Bemerkung)**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[11].Field.Value)_
+
 ### Section 12:
+„Inhalt “: Historische Daten
 
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s12.png)
 
+Der Inhalt der Sektion ist umschlossen mit einem weiteren Tag „Subreport9“.
+Im Subreport"Verzeichnis befinden sich Unterbäume mit dem Tag „Details Level=1“ 
+welche fünf weitere Untersektionen beinhalten.
+
 ![](https://github.com/th-koeln/cranach/blob/master/_stuff/XML_DOCS_IMG/s12_1.png)
+
+* „SectionNumber=0“: **Event Type**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[12].Subreport.Details[x].Section[0].Field.Value)_
+* „SectionNumber=1“: **Datum**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[12].Subreport.Details[x].Section[1].Field.Value)_
+* „SectionNumber=2“: **Anfangsdatum**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[12].Subreport.Details[x].Section[2].Field.Value)_
+* „SectionNumber=3“: **Enddatum**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[12].Subreport.Details[x].Section[3].Field.Value)_
+* „SectionNumber=4“: **Remarks**
+_(Pfad:rootElement.Group[0].GroupHeader.Section[12].Subreport.Details[x].Section[4].Field.Value)_
 
 ### Section 13: _(Default Aufbau)_
 
