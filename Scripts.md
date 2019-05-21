@@ -1,15 +1,17 @@
-## 01: iipimage.sh
-Erzeugt pyramidale TIFFS und muss im Verzeichnis des neuen Imports ausgeführt werden.
+## 01: 010-iipimage.sh
+Erzeugt pyramidale TIFFS. Bilder müssen in CURRENT_IMPORT liegen.
 
-## 02: moveImages.sh
-Kopiert die Bilder ins IIPIMAGES Verzeichnis und muss im Verzeichnis des neuen Imports ausgeführt werden.
+## 02: 020-moveImages.sh
+Kopiert die Bilder ins IIPIMAGES Verzeichnis. Bilder müssen in CURRENT_IMPORT liegen.
 
-## 03: thumbnails.sh
-Erzeugt Thumbs und schiebt sie ins http Verzeichnis
+## 03: 030-thumbnails.sh
+Erzeugt Thumbs und schiebt sie ins http Verzeichnis.
 
-## 04: cn-symlinks.sh
-Referenziert die Bilder ins HTML Verzeichnis
+## 04: 040-cn-symlinks.sh
+Referenziert die Bilder ins HTML Verzeichnis.
 
+## 05: 050-searchDocs.sh
+Verschiebt die PDFs an den richtigen Ort. Daten müssen in CURRENT_IMPORT liegen.
 
 
 ## Sonderfälle
