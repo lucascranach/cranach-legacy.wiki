@@ -3,10 +3,10 @@ Für die Grafiken müssen wir bis Ende Juni einen daten-gestützten Prototypen v
 ## Datenimport & Datenhaltung
 Hier müssen wir einen neuen Importer entwickeln. Ich hatte schon mal angefangen, aber hier sollte Jorge mal einen schöneren Aufschlag machen, der dann in Zusammenarbeit mit Sebastian komplettiert werden sollte. 
 
-**Datenhaltung (Prio 1) **
+### Datenhaltung (Prio 1)
 Da wir im Grunde keine Daten zum Bestand hinzufügen und die Daten in einer anderen Datenbank außerhalb unseres Hoheits- und Verantwortungsbereichs liegen, würde ich vorschlagen die Datenstruktur für das Onlinearchiv so zu optimieren, dass wir sie schnell und einfach abfragen können. Somit würde ich die Daten gerne auf möglichst wenige Tabellen verteilen. Falls jemand hierzu eine andere Meinung hat: bitte melden :) Als Datenbank hätte ich keinen Kummer damit, wenn wir auf MySQL bleiben. Andere Vorschläge sind auch willkommen, denn ggf. wäre eine auch dokumentenbasierte Datenbank durchaus sinnvoll. Dies würde allerdings Anpassungen der Serverinfrastruktur erfordern.  
 
-**Importer (Prio 1) **
+### Importer (Prio 1)
 Einen ersten [Quick&Dirty Aufschlag](https://github.com/th-koeln/cranach/tree/importer) hab ich gemacht. Praktisch wäre es, wenn dieser nicht nur ein Ausgabeformat, z.B. SQL, sondern mehrere. Im aktuellen Fall schreibt er JSON und eine Verzeichnisstruktur mit Markdown Files.
 
 ## Datenschnittstelle-/ Datenzugriff (Prio 2)
@@ -26,10 +26,10 @@ Hier können wir zum Start keine großen Dinge machen/ erwarten, denn der Provid
  
 ## Alternativen und Ergänzungen 
 
-**KirbyCMS **
+### KirbyCMS
 Tja, das neue Kirby fixt mich schon an und es wäre definitiv eine Alternative zu Hugo. Der Vorteil wäre, dass wir damit relativ leicht zusätzlichen, redaktionellen Content verfügbar machen könnten. Das wäre manchmal schon praktisch. Außerdem gibt es ein paar Features, die wirklich gut zum Cranach Projekt passen: REST API & Headless CMS, Virtual pages & external data sources, Asynchronous media API. Damit wäre GraphQL allerdings raus.
 
-**Elastic Search **
+### Elastic Search
 Es gibt einige Suchen, für die ES durchaus sinnvoll sein könnte. Auch die Facettierung könnte uns helfen, ebenso wie die Fuzzy Search und vermutlich noch ein paar andere Features.
 
 mehr fällt mir gerade nicht ein.
